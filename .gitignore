@@ -3,3 +3,4 @@ node_modules/
 .DS_Store
 npm-debug.log
 server/notes.json
+server/data/notes.json
